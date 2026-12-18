@@ -1,0 +1,4 @@
+{% extends 'bookings/base.html' %}{% block title %}Customer account · RinseDesk{% endblock %}{% block content %}
+<main class="section narrow"><div class="eyebrow">CUSTOMER ACCOUNT</div><h1>Create your account</h1><p>Use one account to leave and update your shop reviews.</p>
+<form method="post" class="auth-form">{% csrf_token %}{{ form.non_field_errors }}{% for field in form %}<label>{{ field.label }}{{ field }}{% for error in field.errors %}<small class="form-error">{{ error }}</small>{% endfor %}</label>{% endfor %}<button class="button button-dark" type="submit">Create account</button></form>
+<p>Already have an account? <a href="{% url 'login' %}?next={{ request.GET.next|urlencode }}">Sign in</a></p></main>{% endblock %}

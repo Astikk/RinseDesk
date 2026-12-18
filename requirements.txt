@@ -1,0 +1,5 @@
+Django>=6.0,<6.1
+djangorestframework>=3.16,<4.0
+psycopg[binary]>=3.2,<4.0
+gunicorn>=23,<24
+segno>=1.6,<2.0
